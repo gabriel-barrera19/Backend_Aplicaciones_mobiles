@@ -15,8 +15,13 @@ public class EventoService {
         this.eventoRepository = eventoRepository;
     }
 
-    // Obtener todos los eventos almacenados en MongoDB
+    // Obtener todos los eventos
     public List<Evento> obtenerEventos() {
         return eventoRepository.findAll();
+    }
+
+    // Registrar un nuevo evento en MongoDB
+    public Evento guardarEvento(Evento evento) {
+        return eventoRepository.save(evento);
     }
 }

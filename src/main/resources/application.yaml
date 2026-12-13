@@ -4,6 +4,6 @@ server:
 spring:
   application:
     name: gestion-oportunidades
-  data:
-    mongodb:
-      uri: mongodb+srv://gabarreraa_db_user:WemSPNZQq1hy8htd@cluster0.ivc7vhv.mongodb.net/gestion-oportunidades?retryWrites=true&w=majority
+
+  mongodb:
+    uri: ${MONGODB_URI}
